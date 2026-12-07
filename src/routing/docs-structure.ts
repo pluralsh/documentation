@@ -69,6 +69,10 @@ export const docsStructure: DocSection[] = [
           { path: 'sandboxing', title: 'Sandboxing your cluster' },
           { path: 'edge-configuration', title: 'Edge configuration' },
           { path: 'network-configuration', title: 'Network configuration' },
+          {
+            path: 'split-agent-admin-apis',
+            title: 'Split Agent/Admin APIs',
+          },
           { path: 'private-ca', title: 'Handling private CAs' },
         ],
       },

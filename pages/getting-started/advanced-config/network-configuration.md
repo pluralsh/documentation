@@ -45,6 +45,6 @@ externalIngress:
   hostname: console-ext.your.subdomain # or whatever you'd like to rename it
 ```
 
-This will create a second, limited ingress exposing only the apis listed above via path routing. In this world, we'd also recommend you leave the KAS service also on a similar network as the external ingress.
+This will create a second, limited ingress exposing only the apis listed above via path routing. In this world, we'd also recommend you leave the KAS service also on a similar network as the external ingress. See [Split Agent/Admin APIs](/getting-started/advanced-config/split-agent-admin-apis) for a full walkthrough, including migrating an existing console and reaching the private console over Tailscale.
 
 There are still additional tactics you can use to harden this setup, for instance adding CIDR ranges for the NAT gateways of all the networks the clusters you wish to deploy to reside on can provide robust firewalling for the ingresses you'd configured.
